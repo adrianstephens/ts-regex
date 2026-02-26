@@ -17,8 +17,10 @@
 	],
 	"scripts": {
 		"build": "tsc",
+		"watch": "tsc -watch -p ./",
 		"lint": "eslint \"src/**/*.ts\"",
-		"generate": "ts-node scripts/generate.ts -names -sequences src/unicode-data.ts"
+		"generate": "ts-node scripts/generate.ts -names -sequences src/unicode-data.ts",
+		"link": "npm link @isopodlabs/utilities"
 	},
 	"keywords": [
 		"typescript",
