@@ -34,6 +34,6 @@
 		"typescript-eslint": "^8.26.0"
 	},
 	"dependencies": {
-		"@isopodlabs/utilities": "^1.7.1"
+		"@isopodlabs/utilities": "^2.0.0"
 	}
 }
